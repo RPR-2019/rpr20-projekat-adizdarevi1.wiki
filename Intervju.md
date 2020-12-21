@@ -20,3 +20,7 @@ Dodijeljena tema: "Aplikacija za potraznju i ponudu poslova/usluga".
 11. Da li korisnici mogu dobijati značke za certifikovanu "prodaju" posla? Nešto tipa 3 godine na aplikaciji, uspješno pronađena 3 posla, uspješno dodijeljena 3 posla...
 12. Kako se vrši transakcija? Da li preko aplikacije putem transakcijskih računa, uživo keš ili se može birati...?
 13. Prozor sa poslovima, koje on treba imati funkcionalnosti i koji je otprilike njegov raspored?
+14. Koji vid pretrage treba da bude dostupan?
+   a.) pretraga korisnika?
+   b.) pretraga poslova po kriterijima?
+   c.) kakve pretrage admin treba da ima?
