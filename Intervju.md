@@ -5,8 +5,9 @@ Dodijeljena tema: "Aplikacija za potraznju i ponudu poslova/usluga".
    c) koje su posebne razlike između admina i korisnika onda u ovoj aplikaciji?
    d) koje informacije treba sadržavati korisnik, a koje od njih trebaju biti vidljive ostalim korisnicima?
 2. Da li treba naznačiti da je potražnja za radnicima u nekom poslu popunjena te ostaviti taj posao na aplikaciji ili potpuno obrisati taj posao?
-3. Da li korisnici mogu promijeniti lozinku i username?
-4. Da li postoji neka restrikcija na username?
+3. Da li korisnici mogu promijeniti password i username?
+4. a) Da li postoji neka restrikcija na username?
+   b) Da li postoji neka restrikcija na password?
 5. Da li se poslovi trebaju povezivati po njihovim opisima?
    a) dakle da li su potrebne kolekcije poslova?
    b) da li su potrebne kategorije poslova i koje bi to kategorije bile?
