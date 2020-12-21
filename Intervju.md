@@ -1,8 +1,9 @@
 Dodijeljena tema: "Aplikacija za potraznju i ponudu poslova/usluga".
-
 1. Koliko korisnika treba da ima ova aplikacija? 
    a) Tj. da li treba posebna razlika za admina i korisnika?
    b) da li treba razdvajati korisnike po potražnji i ponudi poslova ili korisnici mogu istovremeno obavljati obje funkcije?
+   c) koje su posebne razlike između admina i korisnika onda u ovoj aplikaciji?
+   d) koje informacije treba sadržavati korisnik, a koje od njih trebaju biti vidljive ostalim korisnicima?
 2. Da li treba naznačiti da je potražnja za radnicima u nekom poslu popunjena te ostaviti taj posao na aplikaciji ili potpuno obrisati taj posao?
 3. Da li korisnici mogu promijeniti lozinku i username?
 4. Da li postoji neka restrikcija na username?
@@ -10,4 +11,11 @@ Dodijeljena tema: "Aplikacija za potraznju i ponudu poslova/usluga".
    a) dakle da li su potrebne kolekcije poslova?
    b) da li su potrebne kategorije poslova i koje bi to kategorije bile?
 6. Kakav meni treba da bude i koje su njegove osnovne funkcije koje očekujete?
+   a) koje još prozore pored menija treba da ima ova aplikacija?
 7. Koliko sličnosti bi ova aplikacija trebala da ima sa `www.fiverr.com` ?
+8. Koliko boja bih trebao koristiti za aplikaciju? Koji spektar boja da koristim?
+9. Da li treba razvrstati lokacije poslova? Da li uopšte treba dodavati lokaciju?
+10. Da li poslovi trebaju sadržavati slike? Koliko maksimalno po poslu, a koliko minimalno?
+11. Da li korisnici mogu dobijati značke za certifikovanu "prodaju" posla? Nešto tipa 3 godine na aplikaciji, uspješno pronađena 3 posla, uspješno dodijeljena 3 posla...
+12. Kako se vrši transakcija? Da li preko aplikacije putem transakcijskih računa, uživo keš ili se može birati...?
+13. Prozor sa poslovima, koje on treba imati funkcionalnosti i koji je otprilike njegov raspored?
