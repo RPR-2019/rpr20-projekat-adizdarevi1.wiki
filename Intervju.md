@@ -24,3 +24,4 @@ Dodijeljena tema: "Aplikacija za potraznju i ponudu poslova/usluga".
    a.) pretraga korisnika?
    b.) pretraga poslova po kriterijima?
    c.) kakve pretrage admin treba da ima?
+15. Da li su neki podaci smješteni u neku datoteku? Ako jesu, kako su organizovani i koji vid podataka je sačuvan?
