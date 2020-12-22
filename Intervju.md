@@ -1,4 +1,5 @@
 Dodijeljena tema: "Aplikacija za potraznju i ponudu poslova/usluga".
+0. Otprilike, šta se očekuje od ove aplikacije? Koja je njena svrha da recimo nisam nikada dobio ovu rečenicu "Aplikacija za..." ?
 1. Koliko korisnika treba da ima ova aplikacija? 
    a) Tj. da li treba posebna razlika za admina i korisnika?
    b) da li treba razdvajati korisnike po potražnji i ponudi poslova ili korisnici mogu istovremeno obavljati obje funkcije?
